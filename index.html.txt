@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Noorjan — Math & CS Educator</title>
+
+  <!-- Tailwind CDN (play) - no build required -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom color tokens (henna green palette) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            henna: {
+              50:  '#f6fbf7',
+              100: '#eaf6ec',
+              200: '#c6ead3',
+              300: '#9fdcaf',
+              400: '#5fcf7f',
+              500: '#2db85a',
+              600: '#279c4e',
+              700: '#1f7a3d',
+              800: '#15562a',
+              900: '#0c2f16'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Small nicety: make links a bit nicer */
+    a.inline-link { text-decoration: underline; }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+  <main class="min-h-screen p-6 md:p-12">
+    <div class="max-w-5xl mx-auto">
+
+      <!-- Header / Hero -->
+      <header class="flex flex-col md:flex-row items-center gap-6 md:gap-10 bg-henna-50 p-6 rounded-2xl shadow-md border border-henna-200">
+        <!-- Use your online image URL here. If you prefer local, put the image file in the same folder and change src to ./profile.jpg -->
+        <img src="https://postimg.cc/gLpnnbCB" alt="Noorjan" class="w-36 h-36 rounded-full object-cover ring-4 ring-henna-100 shadow-sm" />
+
+        <div class="flex-1">
+          <h1 class="text-3xl md:text-4xl font-extrabold leading-tight text-henna-800">Noorjan</h1>
+          <p class="text-sm md:text-base text-henna-700 mt-2">Mathematics & Computer Science Educator • STEM Mentor • EdTech Consultant</p>
+
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-block px-4 py-2 rounded-xl bg-henna-700 text-white font-medium shadow-md">Contact me</a>
+            <!-- Ensure Noorjan.docx is uploaded next to index.html on your host -->
+            <a href="Noorjan.docx" download class="inline-block px-4 py-2 rounded-xl border border-henna-300 bg-white text-henna-900 font-medium">Download Resume</a>
+          </div>
+
+          <div class="mt-4 text-sm text-henna-800">
+            <strong>Location:</strong> Bengaluru, Karnataka, India · <strong>Email:</strong>
+            <a href="mailto:mathmarveluniverse@gmail.com" class="inline-link">mathmarveluniverse@gmail.com</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- About & Skills -->
+      <section class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="md:col-span-2 bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+          <h2 class="text-xl font-semibold text-henna-800">About me</h2>
+          <p class="mt-3 text-slate-700 leading-relaxed">
+            I am an experienced educator with 12+ years in Mathematics and Computer Science, specializing in IB, IGCSE, ICSE, and CBSE curricula. I’ve worked as an Assistant Professor for 8 years and as a freelancer for EdTech companies, developing math, coding, AI, and web design content. I’m certified in Web & Graphic Design and passionate about integrating technology into teaching.
+          </p>
+
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <h3 class="text-sm font-medium text-henna-800">Primary focus</h3>
+              <p class="text-sm text-slate-600">STEM education, curriculum development, coding mentorship</p>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-medium text-henna-800">Availability</h3>
+              <p class="text-sm text-slate-600">Open for online teaching, freelance projects, and EdTech roles</p>
+            </div>
+          </div>
+        </article>
+
+        <aside class="bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+          <h3 class="text-lg font-semibold text-henna-800">Skills</h3>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700">
+            <li>• Mathematics (up to Grade 12, IB, IGCSE, ICSE, CBSE)</li>
+            <li>• Java, C++, Python, Data Structures, AI</li>
+            <li>• HTML, CSS, JavaScript, Web Design</li>
+            <li>• AI-Based Teaching & Adaptive Learning</li>
+            <li>• Online & Blended Learning</li>
+            <li>• Curriculum Development</li>
+          </ul>
+        </aside>
+      </section>
+
+      <!-- Education -->
+      <section class="mt-8 bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+        <h2 class="text-xl font-semibold text-henna-800">Education</h2>
+        <div class="mt-4 space-y-4 text-sm text-slate-700">
+          <div>
+            <div class="flex justify-between">
+              <strong>M.Tech in Computer Science & Networking</strong>
+              <span class="text-slate-500">2009 — 2011</span>
+            </div>
+            <div class="text-slate-600">AMC Engineering College, VTU University — Bengaluru, India</div>
+            <div class="mt-1">Graduated with distinction</div>
+          </div>
+
+          <div>
+            <div class="flex justify-between">
+              <strong>B.E. in Computer Science & Engineering</strong>
+              <span class="text-slate-500">2005 — 2009</span>
+            </div>
+            <div class="text-slate-600">IIT Bangalore — India</div>
+            <div class="mt-1">Graduated with first class</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="mt-8">
+        <h2 class="text-xl font-semibold mb-4 text-henna-800">Selected projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+            <h3 class="font-semibold">STEM E-learning Platform</h3>
+            <p class="mt-2 text-sm text-slate-700">Developed interactive math and coding modules for international curricula and competitive exam prep.</p>
+            <div class="mt-4 flex items-center justify-between text-sm">
+              <div class="text-slate-500">Tech: HTML · CSS · JavaScript · Python</div>
+              <div class="flex gap-2">
+                <a href="#" class="inline-link text-henna-700">Live</a>
+                <a href="#" class="inline-link text-henna-700">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+            <h3 class="font-semibold">Math Marvel Universe</h3>
+            <p class="mt-2 text-sm text-slate-700">Created engaging teaching resources and coding tutorials to help learners worldwide strengthen problem-solving skills.</p>
+            <div class="mt-4 flex items-center justify-between text-sm">
+              <div class="text-slate-500">Tech: C · C++ · C# · Python</div>
+              <div class="flex gap-2">
+                <a href="#" class="inline-link text-henna-700">Live</a>
+                <a href="#" class="inline-link text-henna-700">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="mt-8 bg-white p-6 rounded-2xl shadow-sm border border-henna-200">
+        <h2 class="text-xl font-semibold text-henna-800">Contact</h2>
+        <p class="mt-2 text-sm text-slate-700">Interested in working together? Send a message or email me directly.</p>
+
+        <!-- This form is non-functional static markup. If you want a working form we can wire Netlify Forms or Formspree. -->
+        <form class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3" onsubmit="alert('This contact form is static. To receive messages enable Netlify Forms or Formspree and we will set it up for you.'); return false;">
+          <input class="p-3 rounded-lg border border-henna-200" placeholder="Your name" />
+          <input class="p-3 rounded-lg border border-henna-200" placeholder="Email" />
+          <input class="p-3 rounded-lg border border-henna-200 md:col-span-2" placeholder="Subject" />
+          <textarea class="p-3 rounded-lg border border-henna-200 md:col-span-2" rows="4" placeholder="Message"></textarea>
+          <button class="md:col-span-2 px-4 py-3 rounded-xl bg-henna-700 text-white font-medium">Send message</button>
+        </form>
+
+        <div class="mt-4 text-sm text-slate-600">
+          Or email: <a href="mailto:mathmarveluniverse@gmail.com" class="inline-link text-henna-700">mathmarveluniverse@gmail.com</a>
+        </div>
+      </section>
+
+      <footer class="mt-8 text-sm text-slate-500 text-center">
+        © <span id="year"></span> Noorjan — Built with ❤️
+      </footer>
+    </div>
+  </main>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
